@@ -1,0 +1,38 @@
+{
+  "Science fair": [
+    {
+      "title": "Research topic",
+      "done": true
+    },
+    {
+      "title": "Build model",
+      "done": true
+    },
+    {
+      "title": "Write report",
+      "done": false
+    },
+    {
+      "title": "Practice presentation",
+      "done": false
+    }
+  ],
+  "Portfolio website": [
+    {
+      "title": "Design layout",
+      "done": true
+    },
+    {
+      "title": "Build homepage",
+      "done": false
+    },
+    {
+      "title": "Add projects",
+      "done": false
+    },
+    {
+      "title": "Publish online",
+      "done": false
+    }
+  ]
+}
